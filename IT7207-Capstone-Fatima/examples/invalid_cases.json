@@ -1,0 +1,6 @@
+[
+  {"name": "missing field", "expected": "missing", "reading": {"type": "M", "air_temperature": 300.0, "process_temperature": 310.0, "rotational_speed": 1500, "tool_wear": 100}},
+  {"name": "unsupported type", "expected": "L, M or H", "reading": {"type": "X", "air_temperature": 300.0, "process_temperature": 310.0, "rotational_speed": 1500, "torque": 40.0, "tool_wear": 100}},
+  {"name": "non-numeric value", "expected": "must be a number", "reading": {"type": "M", "air_temperature": 300.0, "process_temperature": 310.0, "rotational_speed": "fast", "torque": 40.0, "tool_wear": 100}},
+  {"name": "non-finite value", "expected": "must be finite", "reading": {"type": "M", "air_temperature": 300.0, "process_temperature": 310.0, "rotational_speed": 1500, "torque": "Infinity", "tool_wear": 100}}
+]

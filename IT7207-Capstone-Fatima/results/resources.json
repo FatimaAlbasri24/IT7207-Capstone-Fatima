@@ -1,0 +1,11 @@
+{
+  "training instance": "ml.m5.large",
+  "training seconds": 134,
+  "billable training seconds": 134,
+  "saved model KB": 75.2,
+  "endpoint instance": "ml.t2.medium",
+  "endpoint start-up seconds": 423,
+  "requests timed": 20,
+  "median request ms": 15.6,
+  "slowest request ms": 23.1
+}

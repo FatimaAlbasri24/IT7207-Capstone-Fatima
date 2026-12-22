@@ -1,0 +1,8 @@
+{
+  "predicted_class": 1,
+  "meaning": "failure",
+  "model_score": 0.889897,
+  "threshold": 0.5,
+  "model_version": "1.0.0-ai4i-original-1222-083559",
+  "warnings": []
+}

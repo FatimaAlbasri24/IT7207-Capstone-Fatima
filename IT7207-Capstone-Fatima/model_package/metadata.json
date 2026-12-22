@@ -1,0 +1,86 @@
+{
+  "model_version": "1.0.0-ai4i-original-1222-083559",
+  "training_job": "ai4i-original-1222-083559",
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "num_round": 200,
+    "max_depth": 4,
+    "eta": 0.1,
+    "subsample": 0.8,
+    "seed": 42
+  },
+  "threshold": 0.5,
+  "target": "Machine failure",
+  "preprocessing": {
+    "input_fields": [
+      "type",
+      "air_temperature",
+      "process_temperature",
+      "rotational_speed",
+      "torque",
+      "tool_wear"
+    ],
+    "feature_order": [
+      "type_L",
+      "type_M",
+      "type_H",
+      "air_temperature",
+      "process_temperature",
+      "rotational_speed",
+      "torque",
+      "tool_wear"
+    ],
+    "type_values": [
+      "L",
+      "M",
+      "H"
+    ],
+    "units": {
+      "air_temperature": "Kelvin",
+      "process_temperature": "Kelvin",
+      "rotational_speed": "rpm",
+      "torque": "Nm",
+      "tool_wear": "minutes"
+    },
+    "training_ranges": {
+      "air_temperature": [
+        295.3,
+        304.4
+      ],
+      "process_temperature": [
+        305.7,
+        313.8
+      ],
+      "rotational_speed": [
+        1168.0,
+        2886.0
+      ],
+      "torque": [
+        3.8,
+        76.6
+      ],
+      "tool_wear": [
+        0.0,
+        253.0
+      ]
+    }
+  },
+  "container": "sagemaker-xgboost:1.7-1",
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "model_sha256": "78353d027434a7aa46e34c6b9b3fb0e8b34bba61a7386181ba2603c388245f99",
+  "split": {
+    "seed": 42,
+    "ratios": "70/15/15",
+    "stratified": true
+  },
+  "versions": {
+    "python": "3.10.20",
+    "xgboost": "1.7.6",
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.7.2",
+    "boto3": "1.45.2",
+    "matplotlib": "3.10.9"
+  }
+}

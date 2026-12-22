@@ -1,0 +1,7 @@
+case,expected (actual class),predicted,score,model_version
+test record 4661,1,1,0.889897,1.0.0-ai4i-original-1222-083559
+test record 9830,1,0,0.405142,1.0.0-ai4i-original-1222-083559
+test record 4258,1,0,0.392454,1.0.0-ai4i-original-1222-083559
+test record 4330,0,0,0.000242,1.0.0-ai4i-original-1222-083559
+test record 2491,0,0,0.000318,1.0.0-ai4i-original-1222-083559
+test record 8290,0,0,6.2e-05,1.0.0-ai4i-original-1222-083559

@@ -1,0 +1,5 @@
+case,expected,what happened
+missing field,rejected,rejected by client before AWS: missing field(s): torque
+unsupported type,rejected,"rejected by client before AWS: type must be L, M or H, got 'X'"
+non-numeric value,rejected,"rejected by client before AWS: rotational_speed must be a number, got 'fast'"
+non-finite value,rejected,"rejected by client before AWS: torque must be finite, got 'Infinity'"
